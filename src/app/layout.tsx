@@ -10,6 +10,7 @@ export const metadata: Metadata = {
   description: "A calm, animated to-do list built with Next.js.",
 };
 
+
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return (
     <html lang="en" data-theme="light" suppressHydrationWarning>
